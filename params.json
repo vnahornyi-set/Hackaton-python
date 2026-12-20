@@ -1,0 +1,41 @@
+{
+  "lat_min": 40.45,
+  "lat_max": 40.95,
+  "lon_min": -74.3,
+  "lon_max": -73.65,
+  "max_acres": 3000,
+  "m2_in_acre": 4046.86,
+  "bad_park_types": [
+    "Cemetery",
+    "Operations",
+    "Parkway",
+    "Strip",
+    "Undeveloped",
+    "Lot",
+    "Buildings/Institutions"
+  ],
+  "only_active": true,
+  "min_inspection_date": null,
+  "fake_zipcode": 99999,
+  "weights": {
+    "population": 0.35,
+    "restaurants": 0.25,
+    "subway": 0.25,
+    "size": 0.15
+  },
+  "radius_population_km": 2.0,
+  "radius_restaurants_km": 0.5,
+  "radius_subway_km": 1.0,
+  "size_cap_acres": 20,
+  "allowed_types": [
+    "Flagship Park",
+    "Community Park",
+    "Neighborhood Park",
+    "Nature Area",
+    "Recreational Field/Courts",
+    "Mall",
+    "Waterfront Facility"
+  ],
+  "min_acres": 0.5,
+  "earth_radius_km": 6371
+}
