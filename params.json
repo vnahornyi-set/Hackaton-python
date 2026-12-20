@@ -38,5 +38,5 @@
   ],
   "min_acres": 0.5,
   "earth_radius_km": 6371,
-  "require_ada":True
+  "require_ada":true
 }
